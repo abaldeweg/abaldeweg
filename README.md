@@ -15,11 +15,11 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-*languages and the like, i am specialized in*
+*languages*
 
 **JavaScript, Go, HTML, CSS, PHP, Python**
 
-*tools, i am working with*
+*tools*
 
 **VueJS, Docker, Ansible, Ubuntu, VSCode, Git, NodeJS, ...**
 
