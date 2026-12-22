@@ -15,14 +15,14 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-*languages*
+*Languages*
 
 **JavaScript, Go, HTML, CSS, PHP, Python**
 
-*tools*
+*Tools*
 
 **VueJS, Docker, Ansible, Ubuntu, VSCode, Git, NodeJS, ...**
 
-*principles*
+*Principles*
 
 **Agile Manifesto, Lean Development, DDD**
